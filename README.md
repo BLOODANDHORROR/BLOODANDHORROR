@@ -1,4 +1,6 @@
-## hello
+<img width="597" height="101" alt="2262" src="https://github.com/user-attachments/assets/66b0a47a-e01b-4932-adcf-5b1090c8d7f0" />
+
+HI THANK YOU AHYDHWHD
 
 <!--
 **BLOODANDHORROR/BLOODANDHORROR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
